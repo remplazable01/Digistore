@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DigiStore</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+    <img src="img/Logo.png" alt="Logo DigiStore">
+    <span>DigiStore</span>
+    </div>
+
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#productos">Productos</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <div class="cart">
+        🛒 <span id="cart-count">0</span>
+    </div>
+</header>
+
+<section class="hero">
+
+    
+    <div class="hero-text">
+        <h1>Colecciona tus Digimon favoritos</h1>
+        <p>
+            Descubre figuras y peluches inspirados en el Mundo Digital.
+        </p>
+
+        <a href="#productos" class="btn">
+            Ver productos
+        </a>
+
+    </div>
+
+</section>
+
+<section id="productos">
+
+    <h2>Productos</h2>
+
+    <div class="products">
+
+        <div class="card">
+
+            <img src="img/dorumon.jpg" alt="Dorumon">
+
+            <h3>Peluche Dorumon</h3>
+
+            <p>Peluche de felpa de 25 cm.</p>
+
+            <p class="price">$24.990</p>
+
+            <p>Stock: 8</p>
+
+            <p>Ingreso: 28/06/2026</p>
+
+            <button onclick="addToCart()">
+                Añadir al carrito
+            </button>
+
+        </div>
+
+        <div class="card">
+
+            <img src="img/agumon.jpg" alt="Agumon">
+
+            <h3>Peluche Agumon</h3>
+
+            <p>Peluche de felpa de 20 cm.</p>
+
+            <p class="price">$19.990</p>
+
+            <p>Stock: 10</p>
+
+            <p>Ingreso: 29/06/2026</p>
+
+            <button onclick="addToCart()">
+                Añadir al carrito
+            </button>
+
+        </div>
+
+        <div class="card">
+
+            <img src="img/Omegamon.jpg" alt="Omegamon">
+
+            <h3>Figura Omegamon</h3>
+
+            <p>Figura coleccionable de PVC.</p>
+
+            <p class="price">$79.990</p>
+
+            <p>Stock: 5</p>
+
+            <p>Ingreso: 30/06/2026</p>
+
+            <button onclick="addToCart()">
+                Añadir al carrito
+            </button>
+
+        </div>
+
+        <div class="card">
+
+            <img src="img/Alphamon.jpg" alt="Alphamon">
+
+            <h3>Figura Alphamon</h3>
+
+            <p>Figura premium articulada.</p>
+
+            <p class="price">$84.990</p>
+
+            <p>Stock: 4</p>
+
+            <p>Ingreso: 01/07/2026</p>
+
+            <button onclick="addToCart()">
+                Añadir al carrito
+            </button>
+
+        </div>
+
+        <div class="card">
+
+            <img src="img/Susanoomon.jpg" alt="Susanoomon">
+
+            <h3>Figura Susanoomon</h3>
+
+            <p>Figura edición especial.</p>
+
+            <p class="price">$89.990</p>
+
+            <p>Stock: 3</p>
+
+            <p>Ingreso: 02/07/2026</p>
+
+            <button onclick="addToCart()">
+                Añadir al carrito
+            </button>
+
+        </div>
+
+        <div class="card">
+
+            <img src="img/Lucemon.jpg" alt="Lucemon">
+
+            <h3>Stand Acrílico Lucemon</h3>
+
+            <p>Stand acrílico para exhibición.</p>
+
+            <p class="price">$14.990</p>
+
+            <p>Stock: 12</p>
+
+            <p>Ingreso: 03/07/2026</p>
+
+            <button onclick="addToCart()">
+                Añadir al carrito
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer id="contacto">
+
+    <p>Digistore@hotmail.com</p>
+    <p>DigiStore © 2026</p>
+
+</footer>
+
+<div id="toast">
+    ✔ Producto añadido al carrito
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
